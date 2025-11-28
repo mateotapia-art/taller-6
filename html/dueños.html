@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Dueños</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gestión de Dueños</h1>
+        <form id="formDueno">
+            <input type="text" id="idDueño" placeholder="Identificación (única)" required>
+            <input type="text" id="nombreDueño" placeholder="Nombre completo" required pattern="[A-Za-záéíóúÁÉÍÓÚñÑñ\s]+">
+            <input type="email" id="email" placeholder="Correo electrónico" required>
+            <input type="text" id="telefono" placeholder="Teléfono (opcional)" pattern="[0-9]{8,15}">
+            <input type="text" id="direccion" placeholder="Dirección (opcional)">
+            <button type="button" onclick="guardarDueño()">Guardar</button>
+            <button type="button" onclick="actualizarDueño()">Actualizar</button>
+            <button type="button" onclick="eliminarDueño()">Eliminar</button>
+            <button type="button" onclick="consultarDueño()">Consultar</button>
+            <button type="button" onclick="limpiarDueño()">Limpiar</button>
+        </form>
+        <a href="../index.html" class="back">Volver al Menú Principal</a>
+    </div>
+    <script src="../js/dueños.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Mascotas</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gestión de Mascotas</h1>
+        <form id="formMascota">
+            <input type="text" id="idMascota" placeholder="ID Mascota (único)" required>
+            <input type="text" id="nombreMascota" placeholder="Nombre mascota" required pattern="[A-Za-záéíóúÁÉÍÓÚñÑ\s]+">
+            <select id="tipo" required>
+                <option value="">Tipo de mascota</option>
+                <option value="perro">Perro</option>
+                <option value="gato">Gato</option>
+                <option value="ave">Ave</option>
+                <option value="reptil">Reptil</option>
+                <option value="otro">Otro</option>
+            </select>
+            <input type="date" id="fechaNac" required>
+            <select id="duenoId" required></select>
+            <button type="button" onclick="guardarMascota()">Guardar</button>
+            <button type="button" onclick="actualizarMascota()">Actualizar</button>
+            <button type="button" onclick="eliminarMascota()">Eliminar</button>
+            <button type="button" onclick="consultarMascota()">Consultar</button>
+            <button type="button" onclick="limpiarMascota()">Limpiar</button>
+        </form>
+        <a href="../index.html" class="back">Volver al Menú Principal</a>
+    </div>
+    <script src="../js/mascotas.js"></script>
+</body>
+</html>
